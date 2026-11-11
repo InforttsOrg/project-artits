@@ -169,7 +169,7 @@ export const AppContent: React.FC = () => {
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                     <span className="text-[11px] font-mono uppercase tracking-wider text-zinc-400 font-semibold">
-                      Today's Visitors Today
+                      Live Traffic Telemetry
                     </span>
                   </div>
                   <div className="w-7 h-7 rounded-lg bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center text-emerald-400 shrink-0">

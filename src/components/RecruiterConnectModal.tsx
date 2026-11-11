@@ -117,7 +117,7 @@ export const RecruiterConnectModal: React.FC<RecruiterConnectModalProps> = ({ is
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span className="text-[11px] font-mono uppercase tracking-wider text-zinc-400 font-semibold">
-                  Today's Visitors Today
+                  Live Traffic Telemetry
                 </span>
               </div>
               <div className="flex items-baseline gap-2 mt-0.5">
