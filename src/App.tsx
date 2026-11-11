@@ -13,7 +13,7 @@ import {
   LinkedInLogo,
   XLogo,
 } from './components/BrandLogos';
-import { trackVisitorEvent, getTodayVisitorCount } from './utils/visitorTracker';
+import { trackVisitorEvent, getTodayVisitorCount, fetchLiveVisitorCount } from './utils/visitorTracker';
 
 // Automatic scroll-to-top and route telemetry
 const ScrollToTop: React.FC = () => {
@@ -29,7 +29,9 @@ export const AppContent: React.FC = () => {
   const [visitorCount, setVisitorCount] = useState<number>(() => getTodayVisitorCount());
 
   useEffect(() => {
-    setVisitorCount(getTodayVisitorCount());
+    fetchLiveVisitorCount().then((count) => {
+      if (count) setVisitorCount(count);
+    });
   }, []);
 
   return (
