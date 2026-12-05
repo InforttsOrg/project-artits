@@ -63,10 +63,10 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
 
           <div className="bio-under-portrait">
             <span className="bio-name">SAHIL RATHEE</span>
-            <span className="bio-role">SENIOR SOFTWARE ENGINEER • FULL STACK &amp; DISTRIBUTED SYSTEMS</span>
+            <span className="bio-role">SENIOR SOFTWARE ENGINEER • FULL STACK, DISTRIBUTED SYSTEMS &amp; QUANT R&amp;D</span>
             <p className="bio-copy">
               Born in 2002 in New Delhi, India. Software engineer specializing in scalable backend architectures,
-              cloud infrastructure, and practical AI systems. Experienced in taking projects from zero to production at scale.
+              cloud infrastructure, and practical AI systems — now also targeting Quantitative Trading &amp; Research Development. Experienced in taking projects from zero to production at scale.
             </p>
           </div>
         </div>
