@@ -32,7 +32,7 @@ export const INITIAL_NODES: Omit<GraphNode, 'x' | 'y' | 'z'>[] = [
     label: 'Meeseeks',
     type: 'project',
     desc: 'Autonomous AI Agent Framework',
-    details: 'Multi-agent orchestration framework for automated codebase refactoring. Implements AST-level context pruning (-70% token costs), dynamic tool integration via Model Context Protocol (MCP), and isolated Docker test verification.',
+    details: 'Multi-agent orchestration framework for automated codebase refactoring. Implements AST-level context pruning, dynamic tool integration via Model Context Protocol (MCP), and isolated Docker test verification.',
     link: 'https://meeseeks.infortts.site',
     status: 'Active',
     color: '#00f3ff'
@@ -42,7 +42,7 @@ export const INITIAL_NODES: Omit<GraphNode, 'x' | 'y' | 'z'>[] = [
     label: 'Mitochondria',
     type: 'project',
     desc: 'Automated Trading Engine',
-    details: 'Sub-millisecond execution engine containerizing MetaTrader 5 inside headless Linux environments. Features real-time market data streaming via NATS JetStream, private container isolation, and vector search pattern matching.',
+    details: 'Low-latency execution environment containerizing MetaTrader 5 inside headless Linux environments. Features real-time market data streaming via NATS JetStream, private container isolation, and vector search pattern matching.',
     link: 'https://forensics.infortts.site',
     status: 'Active',
     color: '#10b981'
@@ -150,7 +150,7 @@ export const INITIAL_NODES: Omit<GraphNode, 'x' | 'y' | 'z'>[] = [
     label: 'BigHit Cloud',
     type: 'project',
     desc: 'Cloud Infrastructure Optimization',
-    details: 'Cloud infrastructure optimization project resulting in an 80% reduction in footprint for a major sports platform. Engineered using AWS, Terraform, and Kubernetes.',
+    details: 'Mobile and backend modernization at BigHit Sportz with ~80% smaller app bundle and ~60% server efficiency gains, using AWS, Kubernetes, Neptune and OpenSearch.',
     status: 'Active',
     color: '#6366f1'
   },
@@ -158,8 +158,8 @@ export const INITIAL_NODES: Omit<GraphNode, 'x' | 'y' | 'z'>[] = [
     id: 'gymwise',
     label: 'GymWise India',
     type: 'project',
-    desc: 'Enterprise Fitness ERP & K8s',
-    details: 'Global fitness operations SaaS serving 300+ gyms across Delhi NCR, Australia, and Singapore. Containerized microservices & Terraform IaC with 99.99% high availability.',
+    desc: 'Fitness Operations SaaS',
+    details: 'Fitness operations SaaS with a Go backend, Flutter/Dart apps built via build flavors, Qdrant vector retrieval, Redis, and AWS infrastructure managed with Terraform and Ansible.',
     status: 'Active',
     color: '#10b981',
     link: 'https://gymwise.in'
@@ -169,7 +169,7 @@ export const INITIAL_NODES: Omit<GraphNode, 'x' | 'y' | 'z'>[] = [
     label: 'Gamix Labs',
     type: 'project',
     desc: 'Online Game Engine & Backend',
-    details: 'Engineered online game backends and HTML5/PWA gaming titles for tier-1 clients (OneFC, Bombay Play) using Cocos Creator engine and high-throughput Node.js streaming.',
+    details: 'Built real-time online game backends and HTML5/PWA titles with clients including OneFC and Bombay Play using Cocos Creator Engine and Node.js services.',
     status: 'Active',
     color: '#f59e0b',
     link: 'https://gamixlabs.com'
@@ -244,7 +244,7 @@ export const INITIAL_NODES: Omit<GraphNode, 'x' | 'y' | 'z'>[] = [
     label: 'Docker & Swarms',
     type: 'skill',
     desc: 'Infrastructure Isolation',
-    details: 'Container isolation to guarantee database security (no exposed host ports except through reverse proxies like Caddy or local Adminer).',
+    details: 'Container isolation for database security (no exposed host ports except through reverse proxies like Caddy or local Adminer).',
     color: '#38bdf8'
   },
   {
@@ -292,7 +292,7 @@ export const INITIAL_NODES: Omit<GraphNode, 'x' | 'y' | 'z'>[] = [
     label: 'React Native',
     type: 'skill',
     desc: 'Cross-Platform Mobile Apps',
-    details: 'High-performance mobile engineering (BigHit app rebuild, ~80% size reduction, native bridge modules, GPS geofencing, real-time chat).',
+    details: 'High-performance mobile engineering (BigHit app work, ~80% bundle size reduction, real-time chat).',
     color: '#61dafb'
   },
   {

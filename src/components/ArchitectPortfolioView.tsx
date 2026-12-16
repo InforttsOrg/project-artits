@@ -106,8 +106,8 @@ export const ArchitectPortfolioView: React.FC = () => {
       highlights: [
         'Contractually architected and scaled an enterprise sports and wellness ecosystem featuring real-time scorecard streaming.',
         'Deployed autonomous agentic dev and test pipelines, speeding up release cadence and feature turnaround time.',
-        'Optimized AI infrastructure and RAG telemetry, achieving a 70% reduction in monthly AI token expenditure.',
-        'Engineered edge-computed billing and GST-compliance solution for SMBs with sub-50ms latency.',
+        'Optimized AI infrastructure and RAG telemetry to reduce monthly AI token expenditure.',
+        'Engineered a low-latency edge-computed billing and GST-compliance solution for SMBs.',
       ],
       techStack: ['Flutter', 'Next.js', 'Go', 'PostgreSQL', 'Redis', 'Qdrant Vector DB', 'Docker', 'Cloudflare Workers'],
       accentBorder: 'border-sky-500/30',
@@ -165,9 +165,9 @@ export const ArchitectPortfolioView: React.FC = () => {
         </div>
       ),
       highlights: [
-        'Built an autonomous multi-agent orchestration framework in Python and Go supporting tool-calling supervisor loops, vector-backed shared memory, and deterministic self-healing routines.',
-        'Implemented AST-based context compression algorithms reducing LLM context window consumption by ~71.4% with dynamic prompt caching.',
-        'Engineered secure Docker sandbox execution runtimes for autonomous coding agents with automated decision verification loops.',
+        'Built an autonomous multi-agent orchestration framework in Python supporting tool-calling supervisor loops, vector-backed shared memory, and verification-gated routines.',
+        'Implemented AST-based context pruning to reduce LLM prompt size, alongside vector-backed shared memory and Docker-sandboxed execution.',
+        'Engineered Docker sandbox execution runtimes for autonomous coding agents with automated verification loops.',
         'Designed hybrid agentic RAG retrieval architectures and hierarchical vector indexing for long-horizon task persistence.',
       ],
       techStack: ['Autonomous AI Agents', 'Multi-Agent Swarms', 'Python', 'Go', 'Docker', 'AST Parsing', 'Vector Embeddings', 'LLM Orchestration'],
@@ -195,12 +195,12 @@ export const ArchitectPortfolioView: React.FC = () => {
         </div>
       ),
       highlights: [
-        'Architected tick-level market data streaming and simulation backtesting pipelines in Go and Python with sub-millisecond execution latency.',
+        'Architected tick-level market data streaming and backtesting pipelines in Go and Python.',
         'Formulated mathematical trading models and real-time order-book telemetry streaming via NATS JetStream and in-memory ring buffers.',
-        'Engineered sub-millisecond MetaTrader 5 execution bridge with zero open database ports on private isolated VPC container networks.',
+        'Engineered a containerized MetaTrader 5 execution bridge with PostgreSQL and Qdrant isolated on a private container network.',
         'Developed invariant-based risk safeguards: dynamic position sizing, trailing circuit breakers, and programmatic drawdown enforcement.',
       ],
-      techStack: ['Quantitative Systems', 'Algorithmic Trading', 'Go', 'Python', 'C++', 'NATS JetStream', 'MetaTrader 5', 'HFT Systems'],
+      techStack: ['Quantitative Systems', 'Algorithmic Trading', 'Go', 'Python', 'C++', 'NATS JetStream', 'MetaTrader 5', 'Containerized Execution'],
       accentBorder: 'border-purple-500/30',
       accentBg: 'bg-purple-950/10',
     },
@@ -243,7 +243,7 @@ export const ArchitectPortfolioView: React.FC = () => {
       category: 'fulltime' as const,
       isCareerBreak: false,
       year: '2024–25',
-      role: 'Solution Architect & Lead Full Stack Engineer',
+      role: 'Software Engineer (Systems & Infrastructure)',
       period: 'Jul 2024 – Nov 2025',
       location: 'Gurugram, India',
       badge: 'Full-Time Employment',
@@ -256,24 +256,23 @@ export const ArchitectPortfolioView: React.FC = () => {
         </div>
       ),
       highlights: [
-        'Singlehandedly re-engineered and rewrote the legacy PHP/Laravel backend and Kotlin native mobile application into unified cross-platform Flutter/Dart (Web + Mobile App) and high-concurrency Golang microservices.',
-        'Engineered ultra-fast web page loads and architected a vectorized WebSocket API delivering sub-millisecond real-time event streaming and state synchronization across 300+ gyms.',
-        'Established full-stack observability and centralized logging using Grafana, Loki, and Prometheus with automated latency alarms.',
-        'Architected automated marketing workflows, customer journey automation, and CRM telemetry pipelines powered by self-hosted n8n.',
-        'Spearheaded container orchestration and distributed systems reliability across multi-region deployments (India, Australia, Singapore).',
+        'Re-architected monolithic codebase into 3 standalone Flutter/Dart apps via build flavors (Customer, Partner with biometric attendance, Admin) alongside Next.js web portal.',
+        'Re-engineered backend microservices from PHP Laravel to Go backed by Redis buffer and Qdrant Vector DB for member discovery.',
+        'Built AWS cloud infrastructure (EC2, S3 asset pipelines, API Gateway) via Terraform IaC and Ansible; GCP for Maps & OAuth.',
+        'Implemented gym marketplace booking workflows and algorithmic dynamic pricing based on user engagement.',
       ],
       techStack: [
         'Flutter / Dart',
-        'Golang Microservices',
-        'WebSockets',
-        'Kubernetes',
-        'Grafana',
-        'Prometheus',
-        'Loki',
-        'n8n Workflows',
-        'PHP / Laravel',
-        'Kotlin',
-        'Distributed Systems'
+        'Golang',
+        'Next.js',
+        'PostgreSQL',
+        'Redis',
+        'Qdrant Vector DB',
+        'AWS (EC2, S3, API Gateway)',
+        'GCP',
+        'Terraform IaC',
+        'Ansible',
+        'Docker Swarm'
       ],
       accentBorder: 'border-emerald-500/30',
       accentBg: 'bg-emerald-950/10',
@@ -327,24 +326,27 @@ export const ArchitectPortfolioView: React.FC = () => {
         </div>
       ),
       highlights: [
-        'Helped lead complete cloud migration from legacy Node.js monolith to event-driven Go Serverless on AWS, substantially reducing cloud infrastructure costs while improving server efficiency and runtime performance.',
-        'Migrated the production mobile application from React Native to high-performance Flutter/Dart, delivering an ~80% reduction in bundle size and fluid 60fps native performance.',
-        'Engineered real-time GIS spatial tracking and in-app feed updates utilizing OpenStreetMap, Google Maps API, and custom vector tiling engines.',
-        'Integrated AWS infrastructure pipelines including Amazon Neptune graph database, AWS DynamoDB, OpenSearch clusters, k3s/Kubernetes, and AWS CodePipeline CI/CD.',
+        'Developed a real-time Socket.io Node.js server powering dynamic chat for 2,000 Concurrent Active Users (~400 events/sec peak throughput).',
+        'Engineered live score updates and match telemetry for live-streamed football tournaments using AWS Lambda, Amazon API Gateway and AWS Step Functions, with a dedicated third-umpire web console.',
+        'Architected match ingestion on Amazon DynamoDB and media asset pipelines on Amazon S3; migrated a relational database to Amazon Neptune (Gremlin) and optimized OpenSearch clusters.',
+        'Modernized mobile and backend infrastructure, achieving ~80% reduction in app bundle size and ~60% increase in server efficiency.',
       ],
       techStack: [
-        'Go Serverless',
-        'Flutter / Dart',
-        'AWS Serverless',
-        'GIS & Vector Tiling',
-        'OpenStreetMap',
-        'Google Maps API',
-        'React Native',
+        'TypeScript',
         'Node.js',
-        'AWS DynamoDB',
-        'AWS Neptune',
-        'k3s',
-        'AWS CodePipeline'
+        'React Native',
+        'Socket.io',
+        'AWS Lambda',
+        'Amazon API Gateway',
+        'AWS Step Functions',
+        'Amazon DynamoDB',
+        'Amazon S3',
+        'Amazon Neptune',
+        'OpenSearch',
+        'Docker',
+        'Kubernetes',
+        'AWS IaC',
+        'CI/CD'
       ],
       accentBorder: 'border-emerald-500/30',
       accentBg: 'bg-emerald-950/10',
@@ -372,12 +374,11 @@ export const ArchitectPortfolioView: React.FC = () => {
         </div>
       ),
       highlights: [
-        'Configured performance-oriented Node.js gaming servers with data-streaming services for real-time event streaming using Redis and MongoDB.',
+        'Engineered real-time game simulation backends in Node.js with RabbitMQ messaging, Redis caching, and SQL/NoSQL persistence (MongoDB, Firebase).',
         'Collaborated closely with clients like OneFC and Bombay Play to craft responsive gaming PWAs and HTML5 multiplayer experiences.',
-        'Led development and rollout of facial/voice recognition web+native app for secure user verification.',
-        'Adopted Test-Driven Development (TDD) for faster feedback loops and reliable codebases.',
+        'Formulated and verified Return-to-Player (RTP) probability algorithms via Monte Carlo simulations (10M+ spins at 99.9% confidence interval).',
       ],
-      techStack: ['Angular', 'React', 'Node.js', 'RabbitMQ', 'Redis', 'Postman', 'Kubernetes', 'Docker', 'k3s'],
+      techStack: ['TypeScript', 'Cocos Creator Engine', 'Angular', 'Flutter', 'Node.js', 'RabbitMQ', 'MongoDB', 'Firebase', 'SQL', 'Redis', 'GCP'],
       accentBorder: 'border-emerald-500/30',
       accentBg: 'bg-emerald-950/10',
     },
@@ -439,7 +440,7 @@ export const ArchitectPortfolioView: React.FC = () => {
               Staff / Senior Engineer &amp; Technical Lead
             </p>
             <p className="text-zinc-400 text-base sm:text-lg max-w-2xl leading-relaxed">
-              Available for Senior and Staff roles across <strong className="text-zinc-200 font-semibold">Software Engineering</strong>, <strong className="text-zinc-200 font-semibold">DevOps &amp; Platform Infrastructure</strong>, <strong className="text-zinc-200 font-semibold">Systems Security &amp; DevSecOps</strong>, and <strong className="text-zinc-200 font-semibold">Technical Management</strong>. Proven track record architecting resilient distributed cloud systems, sub-millisecond event streaming engines, and autonomous execution architectures across{' '}
+              Available for Senior and Staff roles across <strong className="text-zinc-200 font-semibold">Software Engineering</strong>, <strong className="text-zinc-200 font-semibold">DevOps &amp; Platform Infrastructure</strong>, <strong className="text-zinc-200 font-semibold">Systems Security &amp; DevSecOps</strong>, and <strong className="text-zinc-200 font-semibold">Technical Management</strong>. Proven track record architecting resilient distributed cloud systems, low-latency event streaming engines, and autonomous execution architectures across{' '}
               <span className="text-zinc-200 font-medium">GymWise</span>,{' '}
               <span className="text-zinc-200 font-medium">BigHit</span>, and{' '}
               <span className="text-zinc-200 font-medium">Gamix Labs</span>.
@@ -455,7 +456,7 @@ export const ArchitectPortfolioView: React.FC = () => {
               <span>Software Engineering</span>
             </div>
             <p className="text-xs text-zinc-400 leading-snug">
-              Distributed backends, high-concurrency microservices, sub-millisecond execution engines, and real-time APIs in Go and Python.
+              Distributed backends, high-concurrency microservices, low-latency execution engines, and real-time APIs in Go and Python.
             </p>
           </div>
 
@@ -465,7 +466,7 @@ export const ArchitectPortfolioView: React.FC = () => {
               <span>DevOps &amp; Platform</span>
             </div>
             <p className="text-xs text-zinc-400 leading-snug">
-              Kubernetes orchestration (K8s / k3s), multi-cloud CI/CD pipelines, Infrastructure as Code, SRE monitoring, and telemetry.
+              Kubernetes orchestration, cloud CI/CD pipelines, Infrastructure as Code, monitoring, and telemetry.
             </p>
           </div>
 
@@ -604,34 +605,34 @@ export const ArchitectPortfolioView: React.FC = () => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6 border-t border-zinc-800/60">
           <div className="flex flex-col gap-1 p-4 rounded-xl bg-zinc-900/30 border border-zinc-800/60">
             <span className="font-mono text-2xl sm:text-3xl font-bold text-white tracking-tight">
-              &lt; 1ms
+              2K CCU
             </span>
-            <span className="text-xs text-zinc-400 font-medium">Order Execution Latency</span>
-            <span className="text-[11px] text-zinc-500 font-mono">Headless Linux MT5 Bridge</span>
+            <span className="text-xs text-zinc-400 font-medium">Real-Time Chat Scale</span>
+            <span className="text-[11px] text-zinc-500 font-mono">BigHit AWS Socket.io</span>
           </div>
 
           <div className="flex flex-col gap-1 p-4 rounded-xl bg-zinc-900/30 border border-zinc-800/60">
             <span className="font-mono text-2xl sm:text-3xl font-bold text-white tracking-tight">
               -80%
             </span>
-            <span className="text-xs text-zinc-400 font-medium">API Latency & Bundle Size</span>
-            <span className="text-[11px] text-zinc-500 font-mono">BigHit Sportz Architecture</span>
+            <span className="text-xs text-zinc-400 font-medium">App Bundle Size</span>
+            <span className="text-[11px] text-zinc-500 font-mono">BigHit Sportz React Native</span>
           </div>
 
           <div className="flex flex-col gap-1 p-4 rounded-xl bg-zinc-900/30 border border-zinc-800/60">
             <span className="font-mono text-2xl sm:text-3xl font-bold text-white tracking-tight">
               +60%
             </span>
-            <span className="text-xs text-zinc-400 font-medium">Server Infrastructure Efficiency</span>
-            <span className="text-[11px] text-zinc-500 font-mono">AWS Neptune & OpenSearch</span>
+            <span className="text-xs text-zinc-400 font-medium">Server Efficiency</span>
+            <span className="text-[11px] text-zinc-500 font-mono">BigHit Sportz AWS Platform</span>
           </div>
 
           <div className="flex flex-col gap-1 p-4 rounded-xl bg-zinc-900/30 border border-zinc-800/60">
             <span className="font-mono text-2xl sm:text-3xl font-bold text-white tracking-tight">
-              0 Ports
+              10M+
             </span>
-            <span className="text-xs text-zinc-400 font-medium">Public DB Exposure</span>
-            <span className="text-[11px] text-zinc-500 font-mono">Isolated Container Network</span>
+            <span className="text-xs text-zinc-400 font-medium">Monte Carlo Simulations</span>
+            <span className="text-[11px] text-zinc-500 font-mono">Gamix Labs RTP Engine</span>
           </div>
         </div>
       </section>
@@ -829,7 +830,7 @@ export const ArchitectPortfolioView: React.FC = () => {
             Technical Stack
           </h2>
           <p className="text-sm text-zinc-400 max-w-xl leading-relaxed">
-            Continuous architecture telemetry across core runtimes, multi-cloud container orchestration, sub-millisecond streaming buses, and vector databases. Hover over any technology to inspect capabilities.
+            Continuous architecture telemetry across core runtimes, container orchestration, event-driven streaming buses, and vector databases. Hover over any technology to inspect capabilities.
           </p>
         </div>
 
@@ -854,7 +855,7 @@ export const ArchitectPortfolioView: React.FC = () => {
           </div>
           <div className="flex items-center gap-2 text-xs font-mono text-zinc-400">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
-            <span>Response SLA: Under 2 Hours • Sector 46, Gurugram</span>
+            <span>Open to Remote &amp; On-site Roles • Sector 46, Gurugram</span>
           </div>
         </div>
 

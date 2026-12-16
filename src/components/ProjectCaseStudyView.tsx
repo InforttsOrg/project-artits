@@ -28,15 +28,15 @@ export const ProjectCaseStudyView: React.FC<ProjectCaseStudyViewProps> = () => {
 
     setTimeout(() => {
       if (project.id === 'zenith' || project.id === 'mitochondria') {
-        setSimOutput(`[SYSTEM OK] Containerized MT5 engine active • Internal NATS messaging verified • Pre-trade risk policy passed (drawdown: OK, max lot: OK) • Order processed in 0.68ms • Private network isolation active (0 public DB ports).`);
+        setSimOutput(`[SYSTEM OK] Containerized MT5 engine active • Internal NATS messaging verified • Pre-trade risk policy passed (drawdown: OK, max lot: OK) • Order processed via pre-trade checks • Private network isolation active.`);
       } else if (project.id === 'meeseeks') {
-        setSimOutput(`[ORCHESTRATOR OK] Task graph generated (4 subagents) • AST context pruning applied (-71.4% tokens) • Docker sandbox static analysis & tests passed • Zero-regression PR generated.`);
+        setSimOutput(`[ORCHESTRATOR OK] Task graph generated • AST context pruning applied • Docker sandbox static analysis & tests passed • Validated PR generated.`);
       } else if (project.id === 'roost') {
-        setSimOutput(`[LEDGER ENGINE OK] Idempotency key verified • Balanced entry (Debit: Rent_Clearing -> Credit: Escrow_Hold) • Advisory lock released • PostgreSQL transaction committed in 2.1ms.`);
+        setSimOutput(`[LEDGER ENGINE OK] Idempotency key verified • Balanced entry (Debit: Rent_Clearing -> Credit: Escrow_Hold) • Advisory lock released • PostgreSQL transaction committed.`);
       } else if (project.id === 'naibooking') {
         setSimOutput(`[BOOKING CORE OK] Tenant scope resolved • Slot availability locked via PostgreSQL advisory lock • Duplicate booking rejected (409) • Razorpay webhook replayed with same idempotency key -> no second payout • Per-country config loaded (currency + timezone) from runtime config.`);
       } else {
-        setSimOutput(`[KUBERNETES EKS OK] Traffic spike absorbed via KEDA autoscaling (5 pods -> 18 pods) • OpenSearch talent query completed in 14ms • Zero downtime verified.`);
+        setSimOutput(`[AWS PIPELINE OK] Lambda & Step Functions score update processed • OpenSearch talent query completed • Containerized services verified.`);
       }
       setSimActive(false);
     }, 600);
