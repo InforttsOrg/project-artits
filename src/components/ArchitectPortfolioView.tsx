@@ -32,7 +32,7 @@ import { TechSkillBadge } from './TechSkillBadge';
 
 export const ArchitectPortfolioView: React.FC = () => {
   const [copiedEmail, setCopiedEmail] = useState(false);
-  const [experienceCategory, setExperienceCategory] = useState<'fulltime' | 'freelance' | 'personal' | 'all'>('fulltime');
+  const [experienceCategory, setExperienceCategory] = useState<'fulltime' | 'freelance' | 'personal' | 'all'>('all');
 
   const email = 'sahil.artits.rathee@gmail.com';
 
@@ -72,16 +72,20 @@ export const ArchitectPortfolioView: React.FC = () => {
         </div>
       ),
       highlights: [
-        'Architecting high-scale booking infrastructure and distributed scheduling microservices with low-latency event synchronization.',
-        'Engineering fault-tolerant transaction ledgers, PostgreSQL advisory locking, and multi-tier Redis caching to handle high-frequency appointment spikes.',
-        'Automated CI/CD deployment pipelines and cloud infrastructure observability across distributed remote service nodes.',
+        'Built on a multi-tenant architecture that serves salon and spa businesses in multiple countries from one deployment, one database model and one codebase.',
+        'Engineered PostgreSQL transaction ledgers with advisory locking and idempotent payout handling, so a retried or out-of-order Razorpay event resolves to the existing record instead of paying an owner twice.',
+        'Deliver the Next.js web client and the React Native (Expo) mobile app against a shared Node.js backend API, with MongoDB for application data and Redis in front of hot reads.',
+        'Provision AWS infrastructure with Terraform and run GitHub Actions pipelines that deploy the Node.js services to EC2 under PM2 process management.',
+        'In progress: globalisation — moving currency and timezone behaviour into per-country runtime configuration so each new market ships without forking the codebase.',
       ],
-      techStack: ['TypeScript', 'Node.js', 'PostgreSQL', 'Redis', 'Docker', 'Microservices', 'REST APIs', 'CI/CD'],
+      caseStudySlug: 'naibooking',
+      techStack: ['Next.js', 'React Native (Expo)', 'Node.js', 'TypeScript', 'MongoDB', 'PostgreSQL', 'Redis', 'Razorpay', 'AWS', 'Terraform', 'GitHub Actions', 'PM2'],
       accentBorder: 'border-sky-500/30',
       accentBg: 'bg-sky-950/10',
     },
     {
       id: 'orealfit',
+      caseStudySlug: null,
       company: 'Orealfit',
       shortName: 'Orealfit',
       category: 'freelance' as const,
@@ -111,6 +115,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     },
     {
       id: 'growthhikes',
+      caseStudySlug: null,
       company: 'GrowthHikes',
       shortName: 'GrowthHikes',
       category: 'freelance' as const,
@@ -141,6 +146,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     // 2. PERSONAL SYSTEMS & PLATFORMS (Started in 2026)
     {
       id: 'meeseeks',
+      caseStudySlug: null,
       company: 'Meeseeks — Autonomous Multi-Agent AI Platform',
       shortName: 'Meeseeks',
       category: 'personal' as const,
@@ -170,6 +176,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     },
     {
       id: 'mitochondria',
+      caseStudySlug: null,
       company: 'Mitochondria — Autonomous Quantitative Trading System',
       shortName: 'Mitochondria',
       category: 'personal' as const,
@@ -201,6 +208,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     // 3. CAREER BREAK: Professional Development & Technical Upskilling (Dec 2025 – Present)
     {
       id: 'career-break-2025',
+      caseStudySlug: null,
       company: 'Career Break',
       shortName: 'Career Break',
       category: 'fulltime' as const,
@@ -229,6 +237,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     // 4. FULL-TIME CORPORATE ROLE: GymWise (Jul 2024 – Nov 2025)
     {
       id: 'gymwise',
+      caseStudySlug: null,
       company: 'GymWise India Private Limited',
       shortName: 'GymWise',
       category: 'fulltime' as const,
@@ -273,6 +282,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     // 5. CAREER BREAK: Self-Directed Learning & Research (Apr 2024 – Jun 2024)
     {
       id: 'career-break-2024',
+      caseStudySlug: null,
       company: 'Career Break',
       shortName: 'Career Break',
       category: 'fulltime' as const,
@@ -298,6 +308,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     // 6. FULL-TIME CORPORATE ROLE: BigHit (Nov 2022 – Mar 2024)
     {
       id: 'bighit',
+      caseStudySlug: null,
       company: 'BigHit Pvt Ltd',
       shortName: 'BigHit',
       category: 'fulltime' as const,
@@ -342,6 +353,7 @@ export const ArchitectPortfolioView: React.FC = () => {
     // 7. FULL-TIME CORPORATE ROLE: Gamix Labs (Mar 2022 – Oct 2022)
     {
       id: 'gamixlabs',
+      caseStudySlug: null,
       company: 'Gamix Labs Private Limited',
       shortName: 'Gamix Labs',
       category: 'fulltime' as const,
@@ -788,6 +800,16 @@ export const ArchitectPortfolioView: React.FC = () => {
                       <TechSkillBadge key={tech} name={tech} />
                     ))}
                   </div>
+
+                  {job.caseStudySlug && (
+                    <Link
+                      to={`/work/${job.caseStudySlug}`}
+                      className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-emerald-400 hover:text-emerald-300 transition-colors w-fit"
+                    >
+                      <span>Read the {job.shortName} engineering case study</span>
+                      <ExternalLink className="w-3.5 h-3.5" />
+                    </Link>
+                  )}
                 </div>
               );
             })}

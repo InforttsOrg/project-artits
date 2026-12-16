@@ -107,7 +107,7 @@ export const AppContent: React.FC = () => {
                 </li>
                 <li>
                   <a
-                    href="/resume"
+                    href="/resume.html"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-zinc-400 hover:text-zinc-200 transition-colors inline-flex items-center gap-1.5 text-xs font-mono"
