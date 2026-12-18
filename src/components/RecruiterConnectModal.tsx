@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { X, Linkedin, ExternalLink, Users, Mail, Phone, MapPin, Check } from 'lucide-react';
-import { trackVisitorEvent, getTodayVisitorCount } from '../utils/visitorTracker';
+import { trackVisitorEvent, getTodayVisitorCount, fetchLiveVisitorCount } from '../utils/visitorTracker';
 
 interface RecruiterConnectModalProps {
   isOpen: boolean;
@@ -17,7 +17,9 @@ export const RecruiterConnectModal: React.FC<RecruiterConnectModalProps> = ({ is
 
     // Track modal opening
     trackVisitorEvent('recruiter_modal_open', { path: window.location.pathname });
-    setVisitorCount(getTodayVisitorCount());
+    fetchLiveVisitorCount().then(c => {
+      if (c) setVisitorCount(c);
+    });
   }, [isOpen]);
 
   useEffect(() => {
@@ -117,7 +119,7 @@ export const RecruiterConnectModal: React.FC<RecruiterConnectModalProps> = ({ is
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span className="text-[11px] font-mono uppercase tracking-wider text-zinc-400 font-semibold">
-                  Today's Visitors Today
+                  Live Traffic Telemetry
                 </span>
               </div>
               <div className="flex items-baseline gap-2 mt-0.5">

@@ -41,7 +41,7 @@ export const QuantumSpacetimeMap: React.FC<QuantumSpacetimeMapProps> = ({ onOpen
     {
       id: 'mitochondria',
       name: 'ZENITH & MITOCHONDRIA',
-      subtitle: 'High-Frequency Forensics Event Horizon',
+      subtitle: 'Quantitative Market Forensics',
       xRatio: 0.22,
       yRatio: 0.32,
       mass: 1400,

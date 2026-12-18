@@ -71,11 +71,11 @@ interface SparkParticle {
 }
 
 const ARCHITECT_PULSES = [
-  "⚡ Sub-millisecond ring buffers synchronized",
-  "🚀 NATS JetStream zero-loss streaming active",
+  "⚡ Low-latency ring buffers synchronized",
+  "🚀 NATS JetStream event streaming active",
   "🤖 Multi-agent autonomous AI swarm coordinated",
   "📈 Forensic MT5 market execution pipeline online",
-  "☁️ High-availability zero-downtime Kubernetes stable",
+  "☁️ Kubernetes container orchestration active",
   "🛡️ Infortts Core security invariants locked"
 ];
 
@@ -83,8 +83,8 @@ const CORE_STACK_CHIPS = [
   { id: 'distributed', label: '#Distributed-Systems-NATS', color: '#00d2ff' },
   { id: 'forensics', label: '#Forensic-Trading-MT5', color: '#f59e0b' },
   { id: 'ai', label: '#Autonomous-AI-Swarms', color: '#8b5cf6' },
-  { id: 'k8s', label: '#Kubernetes-Zero-Downtime', color: '#0ea5e9' },
-  { id: 'lowlatency', label: '#Sub-Millisecond-Execution', color: '#10b981' }
+  { id: 'k8s', label: '#Kubernetes-Orchestration', color: '#0ea5e9' },
+  { id: 'lowlatency', label: '#Low-Latency-Execution', color: '#10b981' }
 ];
 
 export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
@@ -725,7 +725,7 @@ export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
       if (char.x < 3000 && char.y < 3000) districtName = 'Zenith Forensics Hub';
       else if (char.x >= 3000 && char.y < 3000) districtName = 'Meeseeks AI Swarms';
       else if (char.x < 3000 && char.y >= 3000) districtName = 'Roost Escrow Citadel';
-      else districtName = 'BigHit K8s Foundry';
+      else districtName = 'BigHit Cloud Platform';
 
       setGpsCoords({ x: meterX, y: meterY, district: districtName });
 
@@ -1456,10 +1456,10 @@ export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
               >
                 <div className="system-top">
                   <span className="system-name">⚡ ZENITH // FORENSICS</span>
-                  <span className="system-tag">&lt;1ms MT5</span>
+                  <span className="system-tag">MT5 Engine</span>
                 </div>
                 <div className="system-metric">Algorithmic Forex Telemetry • NATS</div>
-                <div className="system-desc">Low-latency order routing with MT5, zero-loss NATS streaming & ring buffers.</div>
+                <div className="system-desc">Low-latency order routing with MT5, NATS event streaming & ring buffers.</div>
               </div>
 
               <div 
@@ -1472,7 +1472,7 @@ export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
               >
                 <div className="system-top">
                   <span className="system-name">🤖 MEESEEKS // AGENT SWARM</span>
-                  <span className="system-tag">-70% RAG Cost</span>
+                  <span className="system-tag">Agent Swarm</span>
                 </div>
                 <div className="system-metric">Autonomous Multi-Agent AI Swarms</div>
                 <div className="system-desc">Self-evolving tool dispatch, multi-agent task planning & automated workflows.</div>
@@ -1488,7 +1488,7 @@ export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
               >
                 <div className="system-top">
                   <span className="system-name">🏢 ROOST // ESCROW SAAS</span>
-                  <span className="system-tag">99.99% Uptime</span>
+                  <span className="system-tag">Escrow Ledger</span>
                 </div>
                 <div className="system-metric">Multi-Tenant Financial Ledger • Go</div>
                 <div className="system-desc">Automated escrow management, GST ledgering & real-time reconciliation.</div>
@@ -1503,11 +1503,11 @@ export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
                 title="Click to view full architecture & metrics"
               >
                 <div className="system-top">
-                  <span className="system-name">☁️ BIGHIT // K8S FOUNDRY</span>
+                  <span className="system-name">☁️ BIGHIT // CLOUD PLATFORM</span>
                   <span className="system-tag">-80% Bundle</span>
                 </div>
-                <div className="system-metric">Cloud K8s Modernization • AWS IaC</div>
-                <div className="system-desc">High-density containerization, Terraform IaC, zero-downtime scaling.</div>
+                <div className="system-metric">AWS Cloud Modernization • AWS IaC</div>
+                <div className="system-desc">Docker, Kubernetes, AWS Lambda & Neptune modernization.</div>
               </div>
             </div>
 
@@ -1530,7 +1530,7 @@ export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
               >
                 <div className="ic">⚡</div>
                 <b>Distributed Systems Engineer</b>
-                <p>Low-latency telemetry streaming (NATS JetStream), in-memory execution engines, and sub-millisecond ring buffers.</p>
+                <p>Low-latency telemetry streaming (NATS JetStream), in-memory execution engines, and low-latency ring buffers.</p>
                 <div className="keys">
                   <span>🕹️ WASD / Touch Joystick to Navigate · <kbd>Space</kbd> for Telemetry Pulse · Hold <kbd>Shift</kbd> to Dash</span>
                 </div>
@@ -1544,7 +1544,7 @@ export const ArchitectRunnerGame: React.FC<ArchitectRunnerGameProps> = ({
               >
                 <div className="ic">🤖</div>
                 <b>Autonomous Agentic Architect</b>
-                <p>Self-evolving multi-agent orchestration, LLM tool dispatch, and automated task planning with 70% reduced overhead.</p>
+                <p>Multi-agent orchestration, LLM tool dispatch, and automated task planning.</p>
                 <div className="keys">
                   <span>🕹️ WASD / Touch Joystick to Navigate · <kbd>Space</kbd> for Agent Dispatch · Hold <kbd>Shift</kbd> to Dash</span>
                 </div>

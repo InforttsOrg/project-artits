@@ -63,10 +63,10 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
 
           <div className="bio-under-portrait">
             <span className="bio-name">SAHIL RATHEE</span>
-            <span className="bio-role">SENIOR SOFTWARE ENGINEER • FULL STACK &amp; DISTRIBUTED SYSTEMS</span>
+            <span className="bio-role">SENIOR SOFTWARE ENGINEER • FULL STACK, DISTRIBUTED SYSTEMS &amp; QUANT R&amp;D</span>
             <p className="bio-copy">
               Born in 2002 in New Delhi, India. Software engineer specializing in scalable backend architectures,
-              cloud infrastructure, and practical AI systems. Experienced in taking projects from zero to production at scale.
+              cloud infrastructure, and practical AI systems — now also targeting Quantitative Trading &amp; Research Development. Experienced in taking projects from zero to production at scale.
             </p>
           </div>
         </div>
@@ -145,10 +145,10 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
                 <span className="company-name">Gym Wise India Private Limited</span>
                 <span className="company-badge-pill">290+ Followers</span>
               </div>
-              <span className="company-role-meta">Solution Architect • Jul 2024 – Nov 2025 • Gurugram, India</span>
+              <span className="company-role-meta">Software Engineer (Systems & Infrastructure) • Jul 2024 – Nov 2025 • Gurugram, India</span>
               <p className="company-impact-text">
-                Enterprise fitness ERP platform serving <b>300+ gyms across Delhi NCR, Australia, and Singapore</b>.
-                Architected Kubernetes clusters & Terraform IaC with <b>99.99% high availability</b>.
+                Fitness operations SaaS with a Go backend, Flutter/Dart apps built from one codebase via build flavors,
+                and AWS infrastructure managed with Terraform and Ansible.
               </p>
               
               {/* Direct Real Links */}
@@ -198,7 +198,7 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
                 <span className="company-name">BigHit Sportz: Sports for All</span>
                 <span className="company-badge-pill gold">⭐ 4.0 (128)</span>
               </div>
-              <span className="company-role-meta">Full Stack Engineer & DevOps Lead • Nov 2022 – Mar 2024 • Mumbai, India</span>
+              <span className="company-role-meta">Full Stack Engineer • Nov 2022 – Mar 2024 • Mumbai, India</span>
               <p className="company-impact-text">
                 Multi-sport platform & youth scouting app (official partner <b>FC Bayern Youth Cup</b> & <b>Bundesliga Dream</b>).
                 Achieved <b>-80% app bundle size reduction</b> and <b>+60% server efficiency</b> with Amazon Neptune graph DB & OpenSearch.
@@ -236,7 +236,7 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
                 <span className="company-tech-tag">AWS Neptune</span>
                 <span className="company-tech-tag">OpenSearch</span>
                 <span className="company-tech-tag">React Native</span>
-                <span className="company-tech-tag">AWS EKS</span>
+                <span className="company-tech-tag">AWS Lambda</span>
               </div>
             </div>
           </div>
@@ -249,12 +249,12 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
             <div className="company-info-slot">
               <div className="company-header-row">
                 <span className="company-name">Roost / Rent1st Escrow Platform</span>
-                <span className="company-badge-pill green">99.99% Uptime</span>
+                <span className="company-badge-pill green">Ledger Platform</span>
               </div>
-              <span className="company-role-meta">Principal Backend Architect • 2023–2025</span>
+              <span className="company-role-meta">Backend Engineer • Project Work</span>
               <p className="company-impact-text">
                 Multi-tenant property management platform with automated escrow reconciliation.
-                Engineered concurrent Go microservices with strict <b>ACID double-entry ledger bookkeeping</b> and zero double-charge errors.
+                Engineered concurrent Go microservices with <b>ACID double-entry ledger bookkeeping</b> and PostgreSQL advisory locks.
               </p>
 
               {/* Direct Real Links */}
@@ -336,7 +336,7 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
             <h3 className="col-heading">Capabilities</h3>
             <ul className="editorial-list">
               <li>Distributed Backend Architecture</li>
-              <li>Cloud Infrastructure & Kubernetes (AWS EKS)</li>
+              <li>Cloud Infrastructure & Kubernetes</li>
               <li>Infrastructure as Code (Terraform)</li>
               <li>Financial Systems & Transaction Ledgers</li>
               <li>Multi-Agent AI Workflows & Tool Integration</li>
@@ -352,12 +352,12 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
           <div className="editorial-col">
             <h3 className="col-heading">Milestones & Benchmarks</h3>
             <ul className="editorial-list">
-              <li><b>99.99% Uptime:</b> Across 300+ gyms in Delhi NCR, Australia & Singapore</li>
-              <li><b>&lt;1ms Execution:</b> Sub-millisecond trade execution in financial engine</li>
-              <li><b>-70% Token Costs:</b> AST context optimization for autonomous code agents</li>
+              <li><b>Go Microservices:</b> Rebuilt legacy PHP/Laravel backend for GymWise</li>
+              <li><b>Pre-Trade Risk Controls:</b> Containerized MT5 trading engine</li>
+              <li><b>AST Context Pruning:</b> Tree-sitter context optimization for code agents</li>
               <li><b>-80% Bundle Size Cut:</b> Mobile build overhaul for BigHit Sportz</li>
-              <li><b>+60% Cloud Cost Savings:</b> Kubernetes KEDA autoscaling migration</li>
-              <li><b>Zero Double-Charge Errors:</b> PostgreSQL advisory locks on Rent1st escrow</li>
+              <li><b>+60% Server Efficiency:</b> Mobile and backend modernization at BigHit Sportz</li>
+              <li><b>Balanced Ledgers:</b> PostgreSQL advisory locks on Rent1st escrow</li>
               <li><b>B.Sc. in Computer Science:</b> DDUC, University of Delhi (2018–2021)</li>
             </ul>
           </div>
@@ -382,7 +382,7 @@ export const AboutCapabilitiesSection: React.FC<AboutCapabilitiesSectionProps> =
               </li>
               <li>
                 <b>Orealfit Wellness Platform</b>
-                <small>High-availability backend with sub-50ms billing pipelines</small>
+                <small>Backend with low-latency billing pipelines</small>
               </li>
             </ul>
           </div>

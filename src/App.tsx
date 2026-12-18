@@ -13,7 +13,7 @@ import {
   LinkedInLogo,
   XLogo,
 } from './components/BrandLogos';
-import { trackVisitorEvent, getTodayVisitorCount } from './utils/visitorTracker';
+import { trackVisitorEvent, getTodayVisitorCount, fetchLiveVisitorCount } from './utils/visitorTracker';
 
 // Automatic scroll-to-top and route telemetry
 const ScrollToTop: React.FC = () => {
@@ -29,7 +29,9 @@ export const AppContent: React.FC = () => {
   const [visitorCount, setVisitorCount] = useState<number>(() => getTodayVisitorCount());
 
   useEffect(() => {
-    setVisitorCount(getTodayVisitorCount());
+    fetchLiveVisitorCount().then((count) => {
+      if (count) setVisitorCount(count);
+    });
   }, []);
 
   return (
@@ -58,11 +60,11 @@ export const AppContent: React.FC = () => {
             <div className="flex flex-col gap-3">
               <span className="font-display font-bold text-lg text-white">Sahil Rathee</span>
               <p className="text-sm text-zinc-400 leading-relaxed max-w-sm">
-                Staff &amp; Senior Systems Engineer specializing in Software Engineering, Cloud Platform DevOps, Zero-Trust Security, and Technical Management.
+                Backend &amp; Full-Stack Engineer specializing in distributed systems, serverless AWS, multi-tenant SaaS, and payment-grade backend services.
               </p>
               <div className="flex items-center gap-2 pt-2 text-xs font-mono text-zinc-400">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>Available for Senior &amp; Staff Roles • Software • DevOps • Security • Management</span>
+                <span>Open to remote and Gurugram roles • Immediate joiner • Backend • Full-Stack • Cloud</span>
               </div>
             </div>
 
@@ -105,7 +107,7 @@ export const AppContent: React.FC = () => {
                 </li>
                 <li>
                   <a
-                    href="/resume"
+                    href="/resume.html"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-zinc-400 hover:text-zinc-200 transition-colors inline-flex items-center gap-1.5 text-xs font-mono"
@@ -169,7 +171,7 @@ export const AppContent: React.FC = () => {
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                     <span className="text-[11px] font-mono uppercase tracking-wider text-zinc-400 font-semibold">
-                      Today's Visitors Today
+                      Live Traffic Telemetry
                     </span>
                   </div>
                   <div className="w-7 h-7 rounded-lg bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center text-emerald-400 shrink-0">

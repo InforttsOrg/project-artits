@@ -138,7 +138,7 @@ const track2DevOps: TechItem[] = [
   },
   {
     name: 'AWS Cloud',
-    category: 'ECS, VPC, S3, IAM',
+    category: 'Lambda, VPC, S3, IAM',
     color: '#FF9900',
     bg: 'rgba(255, 153, 0, 0.08)',
     border: 'rgba(255, 153, 0, 0.25)',
@@ -312,8 +312,8 @@ const track4Databases: TechItem[] = [
     )
   },
   {
-    name: 'LangGraph & AI Agents',
-    category: 'Supervised Multi-Agent Loops',
+    name: 'Agentic AI & Tool Calling',
+    category: 'Multi-Agent Loops',
     color: '#A855F7',
     bg: 'rgba(168, 85, 247, 0.08)',
     border: 'rgba(168, 85, 247, 0.25)',
