@@ -60,11 +60,11 @@ export const AppContent: React.FC = () => {
             <div className="flex flex-col gap-3">
               <span className="font-display font-bold text-lg text-white">Sahil Rathee</span>
               <p className="text-sm text-zinc-400 leading-relaxed max-w-sm">
-                Staff &amp; Senior Systems Engineer specializing in Software Engineering, Cloud Platform DevOps, Zero-Trust Security, Quant Trading &amp; Research Development, and Technical Management.
+                Backend &amp; Full-Stack Engineer specializing in distributed systems, serverless AWS, multi-tenant SaaS, and payment-grade backend services.
               </p>
               <div className="flex items-center gap-2 pt-2 text-xs font-mono text-zinc-400">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>Available for Senior &amp; Staff Roles • Software • DevOps • Security • Quant Trading &amp; R&amp;D • Management</span>
+                <span>Open to remote and Gurugram roles • Immediate joiner • Backend • Full-Stack • Cloud</span>
               </div>
             </div>
 
