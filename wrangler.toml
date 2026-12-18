@@ -4,9 +4,3 @@ pages_build_output_dir = "dist"
 
 [vars]
 # Add any environment variables here
-
-[[d1_databases]]
-binding = "DB"
-database_name = "infortts-artits-db"
-database_id = "infortts-artits-db"
-
