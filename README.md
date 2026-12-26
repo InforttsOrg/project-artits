@@ -1,5 +1,13 @@
 # Artits — Personal Portfolio & Resume
 
+<!-- github-badges:start -->
+[![Stars](https://img.shields.io/github/stars/InforttsOrg/project-artits?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-artits/stargazers) [![Forks](https://img.shields.io/github/forks/InforttsOrg/project-artits?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-artits/network/members) [![Watchers](https://img.shields.io/github/watchers/InforttsOrg/project-artits?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-artits/watchers) [![Issues](https://img.shields.io/github/issues/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits/issues) [![Pull Requests](https://img.shields.io/github/issues-pr/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits/pulls) [![Contributors](https://img.shields.io/github/contributors/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits/graphs/contributors)
+
+[![Last Commit](https://img.shields.io/github/last-commit/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits/commits) [![Commit Activity](https://img.shields.io/github/commit-activity/m/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits/pulse) [![Top Language](https://img.shields.io/github/languages/top/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits) [![Repo Size](https://img.shields.io/github/repo-size/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits) [![License](https://img.shields.io/github/license/InforttsOrg/project-artits?style=flat-square)](https://github.com/InforttsOrg/project-artits) [![Release](https://img.shields.io/github/v/release/InforttsOrg/project-artits?include_prereleases&style=flat-square)](https://github.com/InforttsOrg/project-artits/releases) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/InforttsOrg/project-artits/pulls)
+
+[![CI: Deploy](https://github.com/InforttsOrg/project-artits/actions/workflows/deploy.yml/badge.svg)](https://github.com/InforttsOrg/project-artits/actions/workflows/deploy.yml)
+<!-- github-badges:end -->
+
 **Live domain:** `artits.infortts.site`
 
 Artits is Sahil Rathee’s personal portfolio and professional resume hub. It is the canonical public surface for his work, skills, projects, and connections.
@@ -81,3 +89,27 @@ The `Jenkinsfile` is auto-generated and currently swallows this gate (`./validat
 ## Dependency locks
 
 `package-lock.json` is the authoritative lock — CI, `Dockerfile` and `docker-compose.yml` all use npm. A stale `pnpm-lock.yaml` / `pnpm-workspace.yaml` is also committed; a `pnpm install` will therefore not reproduce the deployed tree. Regenerate from npm, or delete the pnpm files if pnpm is no longer used.
+
+<!-- github-insights:start -->
+
+---
+
+## Star History
+
+<a href="https://star-history.com/#InforttsOrg/project-artits&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/project-artits&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/project-artits&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=InforttsOrg/project-artits&type=Date" />
+  </picture>
+</a>
+
+## Contributors & Activity
+
+<a href="https://github.com/InforttsOrg/project-artits/graphs/contributors">
+  <img alt="Contributors" src="https://contrib.rocks/image?repo=InforttsOrg/project-artits" />
+</a>
+
+- [Pulse & Summary](https://github.com/InforttsOrg/project-artits/pulse) · [Commit Activity](https://github.com/InforttsOrg/project-artits/graphs/commit-activity) · [Contributors Graph](https://github.com/InforttsOrg/project-artits/graphs/contributors) · [Network Graph](https://github.com/InforttsOrg/project-artits/network) · [Issues](https://github.com/InforttsOrg/project-artits/issues) · [Pull Requests](https://github.com/InforttsOrg/project-artits/pulls)
+
+<!-- github-insights:end -->
